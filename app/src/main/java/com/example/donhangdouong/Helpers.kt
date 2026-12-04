@@ -17,4 +17,4 @@ object QuyTacDon_2230{
     }
 }
 fun tinhTienGoc(soLuong: Int): Int= soLuong*GIA_MOT_LY
-fun diDangTien(tien: Int): String = String().format(Locale.US,"%,d", tien).replace(',','.')+ "đ"
+fun dinhDangTien(tien: Int): String = String().format(Locale.US,"%,d", tien).replace(',','.')+ "đ"
